@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #faf7fb;
+    color: #2a2a2a;
+    line-height: 1.8;
+}
+
+/* HERO MUSICAL */
+.music-hero {
+    height: 70vh;
+    background: url("images/hero-music.jpg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.music-hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(90, 24, 154, 0.75),
+        rgba(193, 53, 132, 0.65)
+    );
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* SECTIONS */
+.bio-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.bio-section h2 {
+    text-align: center;
+    color: #5a189a;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.bio-section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.alt {
+    background: linear-gradient(
+        to right,
+        #f3e8ff,
+        #fde2f3
+    );
+    border-radius: 20px;
+}
+
+/* IMAGES ENTRE SECTIONS */
+.image-break {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.image-break img {
+    width: 320px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* FOOTER */
+footer {
+    background: #5a189a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .image-break img {
+        width: 85%;
+        height: auto;
+    }
+}
